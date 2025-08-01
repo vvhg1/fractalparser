@@ -7,7 +7,4 @@ name = "fractalparser"
 version = "0.1.1"
 description = "A simple Python package for parsing json to markdown"
 authors = [{ name = "vvhg1", email = "victor.hobe.gelting@gmail.com" }]
-dependencies = [
-    "PyYAML",
-]
-
+dependencies = ["PyYAML", "pytest"]
